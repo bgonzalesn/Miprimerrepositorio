@@ -1,0 +1,33 @@
+# Dependencias
+/vendor/
+/node_modules/
+
+# Configuración local
+.env
+.idea/
+.vscode/
+.phpunit.result.cache
+
+# Uploads
+/public/uploads/
+/storage/
+
+# Logs
+/logs/*.log
+/var/log/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.project
+.classpath
+.settings/
+
+# Composer
+composer.lock
+
+# Tests coverage
+/tests/_output/
+/tests/_support/_generated/
